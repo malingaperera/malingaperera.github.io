@@ -240,7 +240,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ['robots.txt', 'assets/js/fire-calculator.js']
+  exclude: ['robots.txt', 'assets/js/fire-calculator.js', 'assets/js/ai-report-card.js']
   uglifier_args:
     harmony: true
 
